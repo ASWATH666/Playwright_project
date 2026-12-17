@@ -1,0 +1,6 @@
+[
+  { "username": "aswath595@gmail.com", "password": "Vaswath@595", "expected": "valid" },
+  { "username": "aswath592@gmail.com", "password": "Vaswath@595", "expected": "invalid" },
+  { "username": "aswath595@gmail.com", "password": "Vaswath@593", "expected": "invalid" },
+  { "username": "aswath592@gmail.com ", "password": "Vaswath@593", "expected": "invalid" }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "playwright_final_project",
+  "version": "1.0.0",
+  "description": "Playwright + JavaScript tests for the Tutorialsninja demo shop (migrated from Selenium)",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "test:smoke": "playwright test --project=chromium --grep @smoke",
+    "test:regression": "playwright test --project=chromium --grep @regression",
+    "test:firefox": "playwright test --project=firefox",
+    "test:edge": "playwright test --project=edge",
+    "test:webkit": "playwright test --project=webkit",
+    "test:all-browsers": "playwright test",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report reports/html-report"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "dotenv": "^18.0.10"
+  }
+}

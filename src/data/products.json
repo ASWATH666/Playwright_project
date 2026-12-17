@@ -1,0 +1,6 @@
+{
+  "existingProduct": "iMac",
+  "productToOpen": "MacBook",
+  "productForCart": "iPhone",
+  "missingProduct": "zzzNoSuchProduct123"
+}

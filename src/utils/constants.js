@@ -11,4 +11,6 @@ const MESSAGES = {
   addedToCart: (productName) => `Success: You have added ${productName}`,
 };
 
-module.exports = { ROUTES, MESSAGES };
+const WAIT_BETWEEN_TESTS = 2000;
+
+module.exports = { ROUTES, MESSAGES, WAIT_BETWEEN_TESTS };

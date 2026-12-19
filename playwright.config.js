@@ -5,7 +5,7 @@ dotenv.config({ quiet: true });
 
 module.exports = defineConfig({
   testDir: './tests',
-  fullyParallel: true,
+  fullyParallel: false,
   workers: 4,
   retries: process.env.CI ? 1 : 0,
   timeout: 60_000,

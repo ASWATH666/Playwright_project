@@ -4,8 +4,13 @@ const { RegisterPage } = require('../pages/RegisterPage');
 const { LoginPage } = require('../pages/LoginPage');
 const { ProductPage } = require('../pages/ProductPage');
 const { CartPage } = require('../pages/CartPage');
+const { WAIT_BETWEEN_TESTS } = require('../utils/constants');
 
 const test = base.test.extend({
+  waitAfterEachTest: [async ({ page }, use) => {
+    await use();
+    await page.waitForTimeout(WAIT_BETWEEN_TESTS);
+  }, { auto: true }],
   homePage: async ({ page }, use) => {
     await use(new HomePage(page));
   },
